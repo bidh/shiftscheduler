@@ -49,12 +49,22 @@ namespace Planday.Schedule.Api.Controllers
             [FromRoute]long id,
             CancellationToken cancellationToken)
         {
+            if(id <= 0)
+            {
+                return BadRequest("Id should be greater than 0");
+            }
+
             var shiftResult = await getShiftById.QueryAsync(id, cancellationToken);
 
             if (shiftResult.IsFailed)
             {
                 return StatusCode(StatusCodes.Status500InternalServerError,
                     shiftResult.Errors.Select(e => e.Message));
+            }
+
+            if(shiftResult.Value == null)
+            {
+                return NotFound();
             }
 
             string? employeeEmail = null;
