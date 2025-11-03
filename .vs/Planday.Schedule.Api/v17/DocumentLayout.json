@@ -1,0 +1,576 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81DF2B4F-5AA8-4FB4-B4E8-150F8C3889B7}|Planday.Schedule.Api.Tests\\Planday.Schedule.Api.Tests.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.api.tests\\openshiftcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81DF2B4F-5AA8-4FB4-B4E8-150F8C3889B7}|Planday.Schedule.Api.Tests\\Planday.Schedule.Api.Tests.csproj|solutionrelative:planday.schedule.api.tests\\openshiftcontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.api\\controllers\\openshiftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|solutionrelative:planday.schedule.api\\controllers\\openshiftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.api\\validators\\openshiftvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|solutionrelative:planday.schedule.api\\validators\\openshiftvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\commands\\iopenshiftcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\commands\\iopenshiftcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.api\\controllers\\assignshiftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|solutionrelative:planday.schedule.api\\controllers\\assignshiftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\models\\requests\\assignshiftrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\models\\requests\\assignshiftrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.api\\controllers\\shiftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|solutionrelative:planday.schedule.api\\controllers\\shiftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\models\\requests\\openshiftrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\models\\requests\\openshiftrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\queries\\igetshiftquerybyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\queries\\igetshiftquerybyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\queries\\igetallshiftsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\queries\\igetallshiftsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\employeeintegration\\employeeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\employeeintegration\\employeeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\queries\\getshiftbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\queries\\getshiftbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\employeeintegration\\cachedemployeeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\employeeintegration\\cachedemployeeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\queries\\cachedgetshiftbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\queries\\cachedgetshiftbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\queries\\iemployeeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\queries\\iemployeeapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\queries\\getallshiftsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\queries\\getallshiftsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|solutionrelative:planday.schedule.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\commands\\openshiftcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\commands\\openshiftcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\commands\\assignshiftcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\commands\\assignshiftcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\commands\\iassignshiftcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\commands\\iassignshiftcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\configurations\\employeeapioptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\configurations\\employeeapioptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.api\\mappers\\shiftmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|solutionrelative:planday.schedule.api\\mappers\\shiftmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\models\\responses\\shiftresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\models\\responses\\shiftresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|solutionrelative:planday.schedule.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\models\\responses\\employeeresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\models\\responses\\employeeresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.api\\validators\\assignshiftvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93730D8E-29C3-43EC-981C-AE0270DCD78D}|Planday.Schedule.Api\\Planday.Schedule.Api.csproj|solutionrelative:planday.schedule.api\\validators\\assignshiftvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\providers\\connectionstringprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\providers\\connectionstringprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule.infrastructure\\providers\\interfaces\\iconnectionstringprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55B3AB9E-33D3-4404-BC61-0DD805A8169F}|Planday.Schedule.Infrastructure\\Planday.Schedule.Infrastructure.csproj|solutionrelative:planday.schedule.infrastructure\\providers\\interfaces\\iconnectionstringprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|c:\\users\\birajdhakal\\downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\planday.schedule\\planday.schedule.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3338A09F-BAAD-4CC5-86EF-FA13DAF2458F}|Planday.Schedule\\Planday.Schedule.csproj|solutionrelative:planday.schedule\\planday.schedule.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OpenShiftControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api.Tests\\OpenShiftControllerTests.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Api.Tests\\OpenShiftControllerTests.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api.Tests\\OpenShiftControllerTests.cs",
+              "RelativeToolTip": "Planday.Schedule.Api.Tests\\OpenShiftControllerTests.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwCAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:36:31.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShiftController.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Controllers\\ShiftController.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Api\\Controllers\\ShiftController.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Controllers\\ShiftController.cs",
+              "RelativeToolTip": "Planday.Schedule.Api\\Controllers\\ShiftController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T09:43:16.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AssignShiftRequest.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Requests\\AssignShiftRequest.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Models\\Requests\\AssignShiftRequest.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Requests\\AssignShiftRequest.cs",
+              "RelativeToolTip": "Planday.Schedule\\Models\\Requests\\AssignShiftRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:45:16.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OpenShiftRequest.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Requests\\OpenShiftRequest.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Models\\Requests\\OpenShiftRequest.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Requests\\OpenShiftRequest.cs",
+              "RelativeToolTip": "Planday.Schedule\\Models\\Requests\\OpenShiftRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:07:55.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CachedEmployeeApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\EmployeeIntegration\\CachedEmployeeApiClient.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\EmployeeIntegration\\CachedEmployeeApiClient.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\EmployeeIntegration\\CachedEmployeeApiClient.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\EmployeeIntegration\\CachedEmployeeApiClient.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T19:16:52.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OpenShiftController.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Controllers\\OpenShiftController.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Api\\Controllers\\OpenShiftController.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Controllers\\OpenShiftController.cs",
+              "RelativeToolTip": "Planday.Schedule.Api\\Controllers\\OpenShiftController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T11:55:18.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OpenShiftValidator.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Validators\\OpenShiftValidator.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Api\\Validators\\OpenShiftValidator.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Validators\\OpenShiftValidator.cs",
+              "RelativeToolTip": "Planday.Schedule.Api\\Validators\\OpenShiftValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T13:24:31.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IGetShiftQueryById.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Queries\\IGetShiftQueryById.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Queries\\IGetShiftQueryById.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Queries\\IGetShiftQueryById.cs",
+              "RelativeToolTip": "Planday.Schedule\\Queries\\IGetShiftQueryById.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T09:50:39.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetShiftByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Queries\\GetShiftByIdQuery.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\Queries\\GetShiftByIdQuery.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Queries\\GetShiftByIdQuery.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\Queries\\GetShiftByIdQuery.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:14:04.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:08:13.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CachedGetShiftByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Queries\\CachedGetShiftByIdQuery.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\Queries\\CachedGetShiftByIdQuery.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Queries\\CachedGetShiftByIdQuery.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\Queries\\CachedGetShiftByIdQuery.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T18:04:08.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Shift.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Shift.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Models\\Shift.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Shift.cs",
+              "RelativeToolTip": "Planday.Schedule\\Models\\Shift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:34:07.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetAllShiftsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Queries\\GetAllShiftsQuery.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\Queries\\GetAllShiftsQuery.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Queries\\GetAllShiftsQuery.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\Queries\\GetAllShiftsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:05:27.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Program.cs",
+              "RelativeToolTip": "Planday.Schedule.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:32:04.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IEmployeeApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Queries\\IEmployeeApiClient.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Queries\\IEmployeeApiClient.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Queries\\IEmployeeApiClient.cs",
+              "RelativeToolTip": "Planday.Schedule\\Queries\\IEmployeeApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:03:58.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssignShiftController.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Controllers\\AssignShiftController.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Api\\Controllers\\AssignShiftController.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Controllers\\AssignShiftController.cs",
+              "RelativeToolTip": "Planday.Schedule.Api\\Controllers\\AssignShiftController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:36:53.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IOpenShiftCommand.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Commands\\IOpenShiftCommand.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Commands\\IOpenShiftCommand.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Commands\\IOpenShiftCommand.cs",
+              "RelativeToolTip": "Planday.Schedule\\Commands\\IOpenShiftCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T11:56:54.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IGetAllShiftsQuery.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Queries\\IGetAllShiftsQuery.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Queries\\IGetAllShiftsQuery.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Queries\\IGetAllShiftsQuery.cs",
+              "RelativeToolTip": "Planday.Schedule\\Queries\\IGetAllShiftsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T09:48:51.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\EmployeeIntegration\\EmployeeApiClient.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\EmployeeIntegration\\EmployeeApiClient.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\EmployeeIntegration\\EmployeeApiClient.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\EmployeeIntegration\\EmployeeApiClient.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:08:36.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "OpenShiftCommand.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Commands\\OpenShiftCommand.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\Commands\\OpenShiftCommand.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Commands\\OpenShiftCommand.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\Commands\\OpenShiftCommand.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T12:17:54.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AssignShiftCommand.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Commands\\AssignShiftCommand.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\Commands\\AssignShiftCommand.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Commands\\AssignShiftCommand.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\Commands\\AssignShiftCommand.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAEQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:39:07.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IAssignShiftCommand.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Commands\\IAssignShiftCommand.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Commands\\IAssignShiftCommand.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Commands\\IAssignShiftCommand.cs",
+              "RelativeToolTip": "Planday.Schedule\\Commands\\IAssignShiftCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:37:35.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EmployeeApiOptions.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Configurations\\EmployeeApiOptions.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\Configurations\\EmployeeApiOptions.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Configurations\\EmployeeApiOptions.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\Configurations\\EmployeeApiOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:58:34.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ShiftMapper.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Mappers\\ShiftMapper.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Api\\Mappers\\ShiftMapper.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Mappers\\ShiftMapper.cs",
+              "RelativeToolTip": "Planday.Schedule.Api\\Mappers\\ShiftMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T17:10:38.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ShiftResponse.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Responses\\ShiftResponse.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Models\\Responses\\ShiftResponse.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Responses\\ShiftResponse.cs",
+              "RelativeToolTip": "Planday.Schedule\\Models\\Responses\\ShiftResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:24:43.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Planday.Schedule.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\appsettings.json",
+              "RelativeToolTip": "Planday.Schedule.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-03T10:08:01.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EmployeeResponse.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Responses\\EmployeeResponse.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Models\\Responses\\EmployeeResponse.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Responses\\EmployeeResponse.cs",
+              "RelativeToolTip": "Planday.Schedule\\Models\\Responses\\EmployeeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:04:36.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AssignShiftValidator.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Validators\\AssignShiftValidator.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Api\\Validators\\AssignShiftValidator.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Api\\Validators\\AssignShiftValidator.cs",
+              "RelativeToolTip": "Planday.Schedule.Api\\Validators\\AssignShiftValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:01:25.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Models\\Employee.cs",
+              "RelativeToolTip": "Planday.Schedule\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T09:50:36.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ConnectionStringProvider.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Providers\\ConnectionStringProvider.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\Providers\\ConnectionStringProvider.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Providers\\ConnectionStringProvider.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\Providers\\ConnectionStringProvider.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:15:01.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IConnectionStringProvider.cs",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Providers\\Interfaces\\IConnectionStringProvider.cs",
+              "RelativeDocumentMoniker": "Planday.Schedule.Infrastructure\\Providers\\Interfaces\\IConnectionStringProvider.cs",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule.Infrastructure\\Providers\\Interfaces\\IConnectionStringProvider.cs",
+              "RelativeToolTip": "Planday.Schedule.Infrastructure\\Providers\\Interfaces\\IConnectionStringProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T10:14:55.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Planday.Schedule",
+              "DocumentMoniker": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Planday.Schedule.csproj",
+              "RelativeDocumentMoniker": "Planday.Schedule\\Planday.Schedule.csproj",
+              "ToolTip": "C:\\Users\\BirajDhakal\\Downloads\\planday-planday-schedule-api-techtest\\planday-planday-schedule-api-techtest\\Planday.Schedule\\Planday.Schedule.csproj",
+              "RelativeToolTip": "Planday.Schedule\\Planday.Schedule.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-03T09:50:09.891Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
